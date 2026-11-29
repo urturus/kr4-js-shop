@@ -1,11 +1,314 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Оформление заявки. ShopProject — учебный магазин техники и аксессуаров для рабочего места."><title>Оформление заявки — ShopProject</title><link rel="icon" href="images/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head><body><a class="skip-link" href="#main">Перейти к содержимому</a><header><div class="site-header"><a class="site-logo" href="index.html">Shop<span>Project</span></a><button type="button" class="menu-toggle button button--secondary" aria-expanded="false" aria-controls="mainNavbar">Меню</button><nav class="site-nav" id="mainNavbar" aria-label="Основная навигация"><ul class="site-nav__list"><li class="nav-item"><a class="nav-link" href="index.html" >Главная</a></li><li class="nav-item"><a class="nav-link" href="catalog.html" >Каталог</a></li><li class="nav-item"><a class="nav-link" href="order.html" aria-current=page>Заказ</a></li><li class="nav-item"><a class="nav-link" href="contacts.html" >Контакты</a></li></ul></nav></div></header><main id="main" tabindex="-1" class=""><p class="eyebrow">Последний шаг</p><h1>Оформление заявки</h1><p class="page-intro">Оставь контакты и выбери товар. Поля со звёздочкой обязательны.</p><div class="form-panel "><form class="shop-form" data-validate novalidate><div class="form-grid">
- <div class="field "><label for="order-name">Имя *</label><input class="" id="order-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="order-name-error"><small class="field-error" id="order-name-error"></small></div><div class="field "><label for="order-email">Электронная почта *</label><input class="" id="order-email" name="email" type="email" required autocomplete="email" aria-describedby="order-email-error"><small class="field-error" id="order-email-error"></small></div><div class="field "><label for="order-phone">Телефон *</label><input class="" id="order-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7 999 123-45-67" aria-describedby="order-phone-error"><small class="field-error" id="order-phone-error"></small></div>
- <div class="field "><label for="order-product">Товар *</label><select class="form-select" id="order-product" name="product" required aria-describedby="order-product-error"><option value="">Выберите товар</option><option value="1">Наушники Air Studio</option><option value="2">Клавиатура Type 75</option><option value="3">Мышь Point</option><option value="4">Колонка Sound Mini</option><option value="5">Лампа Focus</option><option value="6">Подставка Rise</option><option value="7">USB-хаб Connect</option><option value="8">Коврик Desk Pad</option></select><small class="field-error" id="order-product-error"></small></div>
- <div class="field full "><label for="order-comment">Комментарий</label><textarea class="" id="order-comment" name="comment" rows="3" maxlength="1000"></textarea></div>
- <div class="full "><div class="form-check"><input class="form-check-input" id="order-agreement" name="agreement" type="checkbox" required aria-describedby="order-agreement-error"><label class="form-check-label" for="order-agreement">Согласен на обработку данных для подготовки заявки *</label></div><small class="field-error" id="order-agreement-error"></small></div>
- <div class="full "><div class="actions"><button class="submit-button btn btn-primary" type="submit">Подготовить заявку</button><button class="button button--secondary btn btn-outline-secondary" type="reset">Очистить</button></div><p class="form-message" role="status" aria-live="polite"></p><p class="muted small">Учебная форма. Данные не отправляются на сервер.</p></div></div></form></div></main><footer id="contacts"><div class="footer-inner"><a class="site-logo" href="index.html">Shop<span>Project</span></a><p>Техника для работы. Детали для комфорта.</p><a href="mailto:shop@example.com">shop@example.com</a><p class="small">© 2026 ShopProject · Учебный проект · КР №3</p></div></footer><dialog id="orderDialog" aria-labelledby="dialogTitle"><div class="modal-header"><h2 id="dialogTitle">Быстрый заказ</h2><button class="button button--secondary" id="closeDialog" type="button" aria-label="Закрыть окно">Закрыть</button></div><form class="shop-form" data-validate novalidate><div class="form-grid">
- <div class="field "><label for="modal-name">Имя *</label><input class="" id="modal-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="modal-name-error"><small class="field-error" id="modal-name-error"></small></div><div class="field "><label for="modal-email">Электронная почта *</label><input class="" id="modal-email" name="email" type="email" required autocomplete="email" aria-describedby="modal-email-error"><small class="field-error" id="modal-email-error"></small></div><div class="field "><label for="modal-phone">Телефон *</label><input class="" id="modal-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7 999 123-45-67" aria-describedby="modal-phone-error"><small class="field-error" id="modal-phone-error"></small></div>
- <div class="field "><label for="modal-product">Товар *</label><select class="form-select" id="modal-product" name="product" required aria-describedby="modal-product-error"><option value="">Выберите товар</option><option value="1">Наушники Air Studio</option><option value="2">Клавиатура Type 75</option><option value="3">Мышь Point</option><option value="4">Колонка Sound Mini</option><option value="5">Лампа Focus</option><option value="6">Подставка Rise</option><option value="7">USB-хаб Connect</option><option value="8">Коврик Desk Pad</option></select><small class="field-error" id="modal-product-error"></small></div>
- <div class="field full "><label for="modal-comment">Комментарий</label><textarea class="" id="modal-comment" name="comment" rows="3" maxlength="1000"></textarea></div>
- <div class="full "><div class="form-check"><input class="form-check-input" id="modal-agreement" name="agreement" type="checkbox" required aria-describedby="modal-agreement-error"><label class="form-check-label" for="modal-agreement">Согласен на обработку данных для подготовки заявки *</label></div><small class="field-error" id="modal-agreement-error"></small></div>
- <div class="full "><div class="actions"><button class="submit-button btn btn-primary" type="submit">Подготовить заявку</button><button class="button button--secondary btn btn-outline-secondary" type="reset">Очистить</button></div><p class="form-message" role="status" aria-live="polite"></p><p class="muted small">Учебная форма. Данные не отправляются на сервер.</p></div></div></form></dialog><p class="notification" role="status" aria-live="polite" id="notification"></p><script src="js/validation.js" defer></script><script src="js/modal.js" defer></script><script src="js/main.js" defer></script></body></html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Оформление заявки. ShopProject — учебный магазин техники и аксессуаров для рабочего места."
+    />
+    <title>Оформление заявки — ShopProject</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header>
+      <div class="site-header">
+        <a class="site-logo" href="index.html">Shop<span>Project</span></a
+        ><button
+          type="button"
+          class="menu-toggle button button--secondary"
+          aria-expanded="false"
+          aria-controls="mainNavbar"
+        >
+          Меню
+        </button>
+        <nav class="site-nav" id="mainNavbar" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="order.html" aria-current="page"
+                >Заказ</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html"
+                >Корзина <span data-cart-count>0</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button
+          class="theme-toggle button button--secondary"
+          type="button"
+          aria-pressed="false"
+        >
+          Тёмная тема
+        </button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="">
+      <p class="eyebrow">Последний шаг</p>
+      <h1>Оформление заявки</h1>
+      <p class="page-intro">
+        Оставь контакты и выбери товар. Поля со звёздочкой обязательны.
+      </p>
+      <div class="form-panel">
+        <form class="shop-form" data-validate novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="order-name">Имя *</label
+              ><input
+                class=""
+                id="order-name"
+                name="name"
+                type="text"
+                required
+                minlength="2"
+                maxlength="80"
+                autocomplete="name"
+                aria-describedby="order-name-error"
+              /><small class="field-error" id="order-name-error"></small>
+            </div>
+            <div class="field">
+              <label for="order-email">Электронная почта *</label
+              ><input
+                class=""
+                id="order-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                aria-describedby="order-email-error"
+              /><small class="field-error" id="order-email-error"></small>
+            </div>
+            <div class="field">
+              <label for="order-phone">Телефон *</label
+              ><input
+                class=""
+                id="order-phone"
+                name="phone"
+                type="tel"
+                required
+                autocomplete="tel"
+                placeholder="+7 999 123-45-67"
+                aria-describedby="order-phone-error"
+              /><small class="field-error" id="order-phone-error"></small>
+            </div>
+            <div class="field">
+              <label for="order-product">Товар *</label
+              ><select
+                class="form-select"
+                id="order-product"
+                name="product"
+                required
+                aria-describedby="order-product-error"
+              >
+                <option value="">Выберите товар</option>
+                <option value="1">Наушники Air Studio</option>
+                <option value="2">Клавиатура Type 75</option>
+                <option value="3">Мышь Point</option>
+                <option value="4">Колонка Sound Mini</option>
+                <option value="5">Лампа Focus</option>
+                <option value="6">Подставка Rise</option>
+                <option value="7">USB-хаб Connect</option>
+                <option value="8">Коврик Desk Pad</option></select
+              ><small class="field-error" id="order-product-error"></small>
+            </div>
+            <div class="field full">
+              <label for="order-comment">Комментарий</label
+              ><textarea
+                class=""
+                id="order-comment"
+                name="comment"
+                rows="3"
+                maxlength="1000"
+              ></textarea>
+            </div>
+            <div class="full">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  id="order-agreement"
+                  name="agreement"
+                  type="checkbox"
+                  required
+                  aria-describedby="order-agreement-error"
+                /><label class="form-check-label" for="order-agreement"
+                  >Согласен на обработку данных для подготовки заявки *</label
+                >
+              </div>
+              <small class="field-error" id="order-agreement-error"></small>
+            </div>
+            <div class="full">
+              <div class="actions">
+                <button class="submit-button btn btn-primary" type="submit">
+                  Подготовить заявку</button
+                ><button
+                  class="button button--secondary btn btn-outline-secondary"
+                  type="reset"
+                >
+                  Очистить
+                </button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+              <p class="muted small">
+                Учебная форма. Данные не отправляются на сервер.
+              </p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer id="contacts">
+      <div class="footer-inner">
+        <a class="site-logo" href="index.html">Shop<span>Project</span></a>
+        <p>Техника для работы. Детали для комфорта.</p>
+        <a href="mailto:shop@example.com">shop@example.com</a>
+        <p class="small">© 2026 ShopProject · Учебный проект · КР №4</p>
+      </div>
+    </footer>
+    <dialog id="orderDialog" aria-labelledby="dialogTitle">
+      <div class="modal-header">
+        <h2 id="dialogTitle">Быстрый заказ</h2>
+        <button
+          class="button button--secondary"
+          id="closeDialog"
+          type="button"
+          aria-label="Закрыть окно"
+        >
+          Закрыть
+        </button>
+      </div>
+      <form class="shop-form" data-validate novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="modal-name">Имя *</label
+            ><input
+              class=""
+              id="modal-name"
+              name="name"
+              type="text"
+              required
+              minlength="2"
+              maxlength="80"
+              autocomplete="name"
+              aria-describedby="modal-name-error"
+            /><small class="field-error" id="modal-name-error"></small>
+          </div>
+          <div class="field">
+            <label for="modal-email">Электронная почта *</label
+            ><input
+              class=""
+              id="modal-email"
+              name="email"
+              type="email"
+              required
+              autocomplete="email"
+              aria-describedby="modal-email-error"
+            /><small class="field-error" id="modal-email-error"></small>
+          </div>
+          <div class="field">
+            <label for="modal-phone">Телефон *</label
+            ><input
+              class=""
+              id="modal-phone"
+              name="phone"
+              type="tel"
+              required
+              autocomplete="tel"
+              placeholder="+7 999 123-45-67"
+              aria-describedby="modal-phone-error"
+            /><small class="field-error" id="modal-phone-error"></small>
+          </div>
+          <div class="field">
+            <label for="modal-product">Товар *</label
+            ><select
+              class="form-select"
+              id="modal-product"
+              name="product"
+              required
+              aria-describedby="modal-product-error"
+            >
+              <option value="">Выберите товар</option>
+              <option value="1">Наушники Air Studio</option>
+              <option value="2">Клавиатура Type 75</option>
+              <option value="3">Мышь Point</option>
+              <option value="4">Колонка Sound Mini</option>
+              <option value="5">Лампа Focus</option>
+              <option value="6">Подставка Rise</option>
+              <option value="7">USB-хаб Connect</option>
+              <option value="8">Коврик Desk Pad</option></select
+            ><small class="field-error" id="modal-product-error"></small>
+          </div>
+          <div class="field full">
+            <label for="modal-comment">Комментарий</label
+            ><textarea
+              class=""
+              id="modal-comment"
+              name="comment"
+              rows="3"
+              maxlength="1000"
+            ></textarea>
+          </div>
+          <div class="full">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                id="modal-agreement"
+                name="agreement"
+                type="checkbox"
+                required
+                aria-describedby="modal-agreement-error"
+              /><label class="form-check-label" for="modal-agreement"
+                >Согласен на обработку данных для подготовки заявки *</label
+              >
+            </div>
+            <small class="field-error" id="modal-agreement-error"></small>
+          </div>
+          <div class="full">
+            <div class="actions">
+              <button class="submit-button btn btn-primary" type="submit">
+                Подготовить заявку</button
+              ><button
+                class="button button--secondary btn btn-outline-secondary"
+                type="reset"
+              >
+                Очистить
+              </button>
+            </div>
+            <p class="form-message" role="status" aria-live="polite"></p>
+            <p class="muted small">
+              Учебная форма. Данные не отправляются на сервер.
+            </p>
+          </div>
+        </div>
+      </form>
+    </dialog>
+    <p
+      class="notification"
+      role="status"
+      aria-live="polite"
+      id="notification"
+    ></p>
+    <script src="js/data.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/product.js" defer></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
