@@ -1,0 +1,24 @@
+{
+  "checkedWidths": [
+    360,
+    430,
+    768,
+    1024,
+    1440
+  ],
+  "htmlPages": 6,
+  "checks": [
+    "one h1 per page",
+    "no horizontal page overflow",
+    "all local images load",
+    "all form controls labeled",
+    "local page links resolve",
+    "no JavaScript page errors"
+  ],
+  "interactive": [
+    "KR3: mobile menu, Escape, native modal, focus return",
+    "KR2: Bootstrap navbar, modal, accordion",
+    "KR4: combined search/filter, sorting, pagination, favorites, cart quantities, persistence, promo totals, checkout, form validation, text-only output, theme, invalid ID, malformed storage"
+  ],
+  "date": "2026-11-29"
+}
